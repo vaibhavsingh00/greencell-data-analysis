@@ -1,4 +1,4 @@
-# GreenCell Battery Voltage Analysis
+# GreenCell-data-Analysis
 
 This is my submission for the Python data visualization/manipulation assessment. It takes the GreenCell telemetry dataset (`greencell_data.csv`) and works through all the required parts — plotting, a 5-day moving average, peak/low detection, the sub-20V check, plus both bonus questions (downward slope acceleration and hosting).
 
